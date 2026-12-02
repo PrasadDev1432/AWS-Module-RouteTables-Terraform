@@ -15,10 +15,10 @@ variable "vpc_id" {
 # }
 
 
-# variable "igw_tags" {
-#   type    = map(string)
-#   default = {}
-# }
+variable "igw_tags" {
+  type    = map(string)
+  default = {}
+}
 
 # variable "public_subnet_ids" {
 #   type = list(string)
