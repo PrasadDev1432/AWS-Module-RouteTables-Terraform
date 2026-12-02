@@ -24,13 +24,13 @@ variable "public_subnet_ids" {
   type = list(string)
 }
 
-# variable "private_subnet_ids" {
-#   type = list(string)
-# }
+variable "private_subnet_ids" {
+  type = list(string)
+}
 
-# variable "database_subnet_ids" {
-#   type = list(string)
-# }
+variable "database_subnet_ids" {
+  type = list(string)
+}
 
 # variable "is_peering_required" {
 #   type    = bool
