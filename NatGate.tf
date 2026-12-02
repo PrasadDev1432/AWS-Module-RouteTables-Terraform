@@ -7,5 +7,5 @@ resource "aws_nat_gateway" "main" {
     { Name = "${local.common_names_suffix}-nat" }
   )
 
-  depends_on = [aws_internet_gateway.main]
+  depends_on = [aws_internet_gateway.IGW]
 }
